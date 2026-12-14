@@ -45,7 +45,7 @@ Ich verstehe mich als die, die das Ganze zusammenhält, und lerne dabei jeden Ta
   <tr>
     <td colspan="2" valign="top">
       <h3>📖 Storybound <sub><sup>· in Arbeit, noch privat</sup></sub></h3>
-      Ein gemütliches, märchenhaftes Detektiv-Adventure. Die Katze Beau bewacht eine geheimnisvolle Bibliothek, in der die Märchen durcheinandergeraten sind.
+      Ein gemütliches, märchenhaftes Detektiv-Adventure. Der Kater Beau bewacht eine geheimnisvolle Bibliothek, in der die Märchen durcheinandergeraten sind.
     </td>
   </tr>
 </table>
@@ -64,5 +64,5 @@ Ich verstehe mich als die, die das Ganze zusammenhält, und lerne dabei jeden Ta
 
 <p align="center">
   <img src="assets/avatar-beau.png" alt="Beau, das Logo von CaseyMazey" width="56"><br>
-  <sub>Das ist Beau. Sie passt auf alles auf. · © 2026 CaseyMazey</sub>
+  <sub>Das ist Beau. Er passt auf alles auf. · © 2026 CaseyMazey</sub>
 </p>
